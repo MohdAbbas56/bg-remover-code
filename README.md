@@ -1,1 +1,1 @@
-# bg-remover-code
+# bg-remover
